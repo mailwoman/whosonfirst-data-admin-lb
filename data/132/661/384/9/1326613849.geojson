@@ -26,6 +26,12 @@
     "lbl:bbox":"36.00944,34.49917,36.04944,34.53917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015324798231: \"1a2ff197-6be8-4c67-9472-b2008fccc55c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265761
+        "gn:id":265761,
+        "ovtr:id":"1a2ff197-6be8-4c67-9472-b2008fccc55c"
     },
     "wof:country":"LB",
     "wof:geomhash":"8e884300c813f99328caa84b6a1e457e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326613849,
-    "wof:lastmodified":1566593752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zouq el Mqachrine",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

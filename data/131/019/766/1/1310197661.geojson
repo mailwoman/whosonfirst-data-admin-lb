@@ -26,6 +26,12 @@
     "lbl:bbox":"35.55417,33.55639,35.59417,33.59639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727076000286: \"823af27f-f63b-4659-94f8-2ccaa62fea92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":276590
+        "gn:id":276590,
+        "ovtr:id":"823af27f-f63b-4659-94f8-2ccaa62fea92"
     },
     "wof:country":"LB",
     "wof:geomhash":"dcb7052124459491b48afe89d42f2cc2",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310197661,
-    "wof:lastmodified":1566593963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benouate",
     "wof:parent_id":1108691435,
     "wof:placetype":"locality",

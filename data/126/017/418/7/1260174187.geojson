@@ -26,6 +26,12 @@
     "lbl:bbox":"35.32861,33.28889,35.36861,33.32889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304732915918: \"81b257fb-788c-4ec5-a9ab-6ae47d5385d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":266753,
+        "ovtr:id":"81b257fb-788c-4ec5-a9ab-6ae47d5385d5",
         "wk:page":"Tayrfelsay"
     },
     "wof:country":"LB",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260174187,
-    "wof:lastmodified":1566593941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tair Falsay",
     "wof:parent_id":1108691441,
     "wof:placetype":"locality",

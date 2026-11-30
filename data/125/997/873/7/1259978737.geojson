@@ -26,6 +26,12 @@
     "lbl:bbox":"35.52389,33.80611,35.56389,33.84611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796998573104: \"a4a8f36e-e55f-4ef7-b244-5a774c0d1eed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":276457
+        "gn:id":276457,
+        "ovtr:id":"a4a8f36e-e55f-4ef7-b244-5a774c0d1eed"
     },
     "wof:country":"LB",
     "wof:geomhash":"98f30947c7d82a467fef20e659cfa777",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259978737,
-    "wof:lastmodified":1566594039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boutchai",
     "wof:parent_id":421202301,
     "wof:placetype":"locality",

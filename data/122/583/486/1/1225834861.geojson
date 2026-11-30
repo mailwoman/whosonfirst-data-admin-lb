@@ -26,6 +26,12 @@
     "lbl:bbox":"35.79417,34.24042,35.83417,34.28042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976045821726: \"eceb9cfa-855d-48b9-bcd5-06a7622c475b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":266189
+        "gn:id":266189,
+        "ovtr:id":"eceb9cfa-855d-48b9-bcd5-06a7622c475b"
     },
     "wof:country":"LB",
     "wof:geomhash":"d19df2532814be1e31333630f5e8895e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225834861,
-    "wof:lastmodified":1566594082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ouata Fares",
     "wof:parent_id":421204111,
     "wof:placetype":"locality",

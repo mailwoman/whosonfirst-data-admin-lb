@@ -26,6 +26,12 @@
     "lbl:bbox":"35.4183,33.5622,35.4583,33.6022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666436548361: \"c9af43a3-741a-4faa-bc4c-2e247ab7ec0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7840025
+        "gn:id":7840025,
+        "ovtr:id":"c9af43a3-741a-4faa-bc4c-2e247ab7ec0d"
     },
     "wof:country":"LB",
     "wof:geomhash":"daab97ec23e5b56c2d804629d2914711",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209738419,
-    "wof:lastmodified":1566593911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saraouniye",
     "wof:parent_id":1108691419,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.09722,34.61278,36.13722,34.65278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403963899644: \"ea10d74e-1f1d-4333-adfb-bd394fa38cb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":280562
+        "gn:id":280562,
+        "ovtr:id":"ea10d74e-1f1d-4333-adfb-bd394fa38cb0"
     },
     "wof:country":"LB",
     "wof:geomhash":"479e785a7439ef39eda9365c86835b7d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226733617,
-    "wof:lastmodified":1566594060,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Aabboudiye",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

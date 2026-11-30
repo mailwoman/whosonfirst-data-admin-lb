@@ -26,6 +26,12 @@
     "lbl:bbox":"35.39667,33.235,35.43667,33.275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021689955433: \"ba2e10db-65a7-4d8b-bd34-7b583ad544b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":269376
+        "gn:id":269376,
+        "ovtr:id":"ba2e10db-65a7-4d8b-bd34-7b583ad544b4"
     },
     "wof:country":"LB",
     "wof:geomhash":"4e85a6832b06b7eaf42a623f074186f8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326951435,
-    "wof:lastmodified":1566593753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qalaouiye",
     "wof:parent_id":1108691417,
     "wof:placetype":"locality",

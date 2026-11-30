@@ -26,6 +26,12 @@
     "lbl:bbox":"36.26333,34.54667,36.30333,34.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8078500851047: \"00cb4c05-a8bc-44d7-b251-a4f2c7ada618\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,6 +52,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":414026,
+        "ovtr:id":"00cb4c05-a8bc-44d7-b251-a4f2c7ada618",
         "wk:page":"Al_Qoubaiyat"
     },
     "wof:country":"LB",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209809181,
-    "wof:lastmodified":1566593913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qoubaiyat",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

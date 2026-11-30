@@ -26,6 +26,12 @@
     "lbl:bbox":"35.22222,33.26833,35.26222,33.30833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8798165489525: \"3674bedf-e3b0-442f-8406-4f53f73b033a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":274661
+        "gn:id":274661,
+        "ovtr:id":"3674bedf-e3b0-442f-8406-4f53f73b033a"
     },
     "wof:country":"LB",
     "wof:geomhash":"6766817e09d366eea395e10fe3364b2a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360280563,
-    "wof:lastmodified":1566593981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hammadiye",
     "wof:parent_id":1108691441,
     "wof:placetype":"locality",

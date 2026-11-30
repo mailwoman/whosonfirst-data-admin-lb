@@ -26,6 +26,12 @@
     "lbl:bbox":"35.65861,33.85722,35.69861,33.89722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614155141323: \"dd609625-f717-4422-9871-caa0a26414a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":279043
+        "gn:id":279043,
+        "ovtr:id":"dd609625-f717-4422-9871-caa0a26414a7"
     },
     "wof:country":"LB",
     "wof:geomhash":"af12c0710185105666303b038f134250",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293223429,
-    "wof:lastmodified":1566593839,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Aarbaniye",
     "wof:parent_id":421202301,
     "wof:placetype":"locality",

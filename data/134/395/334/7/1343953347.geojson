@@ -26,6 +26,12 @@
     "lbl:bbox":"35.54,33.40667,35.58,33.44667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806488954484: \"43589b7f-49ce-4f34-8c7c-c134581e48e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":270561
+        "gn:id":270561,
+        "ovtr:id":"43589b7f-49ce-4f34-8c7c-c134581e48e8"
     },
     "wof:country":"LB",
     "wof:geomhash":"b0d6a6b8dd78671fbab3cab2d712f6a9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343953347,
-    "wof:lastmodified":1566593796,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazraat Zaghrine",
     "wof:parent_id":1108691435,
     "wof:placetype":"locality",

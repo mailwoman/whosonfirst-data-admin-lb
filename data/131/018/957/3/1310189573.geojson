@@ -26,6 +26,12 @@
     "lbl:bbox":"35.85754,34.19048,35.89754,34.23048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503497896328: \"56f11e19-debf-4935-9b44-5f5bd9ab2921\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":266833
+        "gn:id":266833,
+        "ovtr:id":"56f11e19-debf-4935-9b44-5f5bd9ab2921"
     },
     "wof:country":"LB",
     "wof:geomhash":"6fe6c70247d1f672b368011498c63903",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310189573,
-    "wof:lastmodified":1566593961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tannourine et Tahta",
     "wof:parent_id":421204111,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.35194,33.47056,35.39194,33.51056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674383151067: \"b56d365c-b28d-4780-a86a-688d69d54bb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":279404
+        "gn:id":279404,
+        "ovtr:id":"b56d365c-b28d-4780-a86a-688d69d54bb7"
     },
     "wof:country":"LB",
     "wof:geomhash":"1a78b1c775accaffe2c51325b4ee646e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209908833,
-    "wof:lastmodified":1566593896,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Maamariye",
     "wof:parent_id":890451987,
     "wof:placetype":"locality",

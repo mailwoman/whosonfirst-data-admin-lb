@@ -26,6 +26,12 @@
     "lbl:bbox":"35.38583,33.54667,35.42583,33.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503479178757: \"c41bbc95-6f55-4e13-a7b9-ce16dd347566\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":281014
+        "gn:id":281014,
+        "ovtr:id":"c41bbc95-6f55-4e13-a7b9-ce16dd347566"
     },
     "wof:country":"LB",
     "wof:geomhash":"723f5a09abef34d311fcfdb20363759d",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1226434885,
-    "wof:lastmodified":1566594057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aabra",
     "wof:parent_id":890451987,
     "wof:placetype":"locality",

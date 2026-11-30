@@ -26,6 +26,12 @@
     "lbl:bbox":"35.97444,33.8925,36.01444,33.9325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453622582482: \"486dd54e-1520-49c2-bf2e-2b7511b52ccf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":269216
+        "gn:id":269216,
+        "ovtr:id":"486dd54e-1520-49c2-bf2e-2b7511b52ccf"
     },
     "wof:country":"LB",
     "wof:geomhash":"dedac927e227f4843e1bc716fd9a37e4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293467905,
-    "wof:lastmodified":1566593831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qsarnaba",
     "wof:parent_id":421171405,
     "wof:placetype":"locality",

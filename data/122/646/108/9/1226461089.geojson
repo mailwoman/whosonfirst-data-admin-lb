@@ -25,6 +25,12 @@
     "lbl:bbox":"35.36441,33.39483,35.40441,33.43483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144399055429: \"424e7205-0550-4ffa-9990-a8dc5c56c214\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7870015
+        "gn:id":7870015,
+        "ovtr:id":"424e7205-0550-4ffa-9990-a8dc5c56c214"
     },
     "wof:country":"LB",
     "wof:geomhash":"7fa4b1cd4e0a1ed25a81c0cc88236ea9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226461089,
-    "wof:lastmodified":1566594075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaoutariyet Al Siyad",
     "wof:parent_id":890451987,
     "wof:placetype":"locality",

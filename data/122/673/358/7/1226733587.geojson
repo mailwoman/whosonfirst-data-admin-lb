@@ -26,6 +26,12 @@
     "lbl:bbox":"36.03833,34.60306,36.07833,34.64306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655086862074: \"5d783dbd-20a7-49f8-b828-0a44243124f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":266886
+        "gn:id":266886,
+        "ovtr:id":"5d783dbd-20a7-49f8-b828-0a44243124f6"
     },
     "wof:country":"LB",
     "wof:geomhash":"2e8905797d2ecb585f4524801b7ef40d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226733587,
-    "wof:lastmodified":1566594060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tell Biri",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

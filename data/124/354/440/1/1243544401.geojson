@@ -26,6 +26,12 @@
     "lbl:bbox":"35.9425,34.22361,35.9825,34.26361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002365851457: \"e151f2c6-9d1a-4b57-9a22-614acc4c6c8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":272831,
+        "ovtr:id":"e151f2c6-9d1a-4b57-9a22-614acc4c6c8e",
         "wk:page":"Kfarsaroun"
     },
     "wof:country":"LB",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243544401,
-    "wof:lastmodified":1566594009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kfarsaroun",
     "wof:parent_id":1108691411,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.59028,33.92194,35.63028,33.96194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860803570582: \"e05385b1-5fd1-44c2-9b71-49d184735a73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265763
+        "gn:id":265763,
+        "ovtr:id":"e05385b1-5fd1-44c2-9b71-49d184735a73"
     },
     "wof:country":"LB",
     "wof:geomhash":"47acc385227d14b8977adda25222a17d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226746617,
-    "wof:lastmodified":1566594059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zouq el Kharab",
     "wof:parent_id":1108691425,
     "wof:placetype":"locality",

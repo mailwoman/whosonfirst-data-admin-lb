@@ -26,6 +26,12 @@
     "lbl:bbox":"35.20329,33.1657,35.24329,33.2057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125657529378: \"6e86ce63-887d-434a-8522-10dcd543dce0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":280005
+        "gn:id":280005,
+        "ovtr:id":"6e86ce63-887d-434a-8522-10dcd543dce0"
     },
     "wof:country":"LB",
     "wof:geomhash":"97f1ab9b2175ae89e5216631f4bf0b48",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343357031,
-    "wof:lastmodified":1566593801,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Henniye",
     "wof:parent_id":1108691441,
     "wof:placetype":"locality",

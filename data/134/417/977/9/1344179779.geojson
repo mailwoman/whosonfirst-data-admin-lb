@@ -26,6 +26,12 @@
     "lbl:bbox":"35.68417,33.92,35.72417,33.96",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072852213305: \"3c886f94-d1af-4c6e-b03e-0195d492e12e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":279386
+        "gn:id":279386,
+        "ovtr:id":"3c886f94-d1af-4c6e-b03e-0195d492e12e"
     },
     "wof:country":"LB",
     "wof:geomhash":"5541d1c2f85a273511f25664eb770add",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344179779,
-    "wof:lastmodified":1566593805,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Miyasse",
     "wof:parent_id":1108691425,
     "wof:placetype":"locality",

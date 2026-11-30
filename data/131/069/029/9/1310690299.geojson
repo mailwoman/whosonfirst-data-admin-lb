@@ -26,6 +26,12 @@
     "lbl:bbox":"36.03222,34.46889,36.07222,34.50889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780344442651: \"fe5318d1-b97c-4938-a107-313a8c5bfe05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":268038
+        "gn:id":268038,
+        "ovtr:id":"fe5318d1-b97c-4938-a107-313a8c5bfe05"
     },
     "wof:country":"LB",
     "wof:geomhash":"a6f17e5edd193e960841427b04f5c635",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310690299,
-    "wof:lastmodified":1566593969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saissouq",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

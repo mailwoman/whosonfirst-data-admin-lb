@@ -26,6 +26,12 @@
     "lbl:bbox":"35.67778,33.73083,35.71778,33.77083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271704947026: \"788b466e-30ce-41a1-947d-a11ea0d0e3c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":270018
+        "gn:id":270018,
+        "ovtr:id":"788b466e-30ce-41a1-947d-a11ea0d0e3c4"
     },
     "wof:country":"LB",
     "wof:geomhash":"11fcafa5866623f22f4ab1b5078d4180",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1277108489,
-    "wof:lastmodified":1566593889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabaa es Safa",
     "wof:parent_id":1108691419,
     "wof:placetype":"locality",

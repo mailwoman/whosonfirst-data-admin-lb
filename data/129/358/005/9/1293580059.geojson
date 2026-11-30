@@ -26,6 +26,12 @@
     "lbl:bbox":"35.8237,33.48089,35.8637,33.52089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109395357239: \"93a6c418-9caa-4e4c-9cb8-603cdc79bb95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6253857
+        "gn:id":6253857,
+        "ovtr:id":"93a6c418-9caa-4e4c-9cb8-603cdc79bb95"
     },
     "wof:country":"LB",
     "wof:geomhash":"902376eb84e4868d6d23b6ab1dc3c630",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293580059,
-    "wof:lastmodified":1566593845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rachaiya el Ouadi",
     "wof:parent_id":1108691439,
     "wof:placetype":"locality",

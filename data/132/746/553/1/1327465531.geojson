@@ -26,6 +26,12 @@
     "lbl:bbox":"35.64,33.90111,35.68,33.94111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089427309120: \"ebaae752-534b-4e0f-9c55-b9739c1eecba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":277717
+        "gn:id":277717,
+        "ovtr:id":"ebaae752-534b-4e0f-9c55-b9739c1eecba"
     },
     "wof:country":"LB",
     "wof:geomhash":"081235f917f510a374147dfd86e826de",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327465531,
-    "wof:lastmodified":1566593758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Aalaq",
     "wof:parent_id":1108691425,
     "wof:placetype":"locality",

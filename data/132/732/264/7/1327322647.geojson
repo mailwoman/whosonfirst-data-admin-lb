@@ -26,6 +26,12 @@
     "lbl:bbox":"36.03556,34.49167,36.07556,34.53167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753433788683: \"5ec013ff-2e4f-46ea-8430-fea35fd66c5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":276407
+        "gn:id":276407,
+        "ovtr:id":"5ec013ff-2e4f-46ea-8430-fea35fd66c5d"
     },
     "wof:country":"LB",
     "wof:geomhash":"062f0ac1cfa9af597b71217786e55784",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327322647,
-    "wof:lastmodified":1566593764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bqerzla",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

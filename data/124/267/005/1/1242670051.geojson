@@ -26,6 +26,12 @@
     "lbl:bbox":"35.56111,33.405,35.60111,33.445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429355393994: \"bf1acc7d-c1b3-4bcc-b963-af5b26df2735\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":270594
+        "gn:id":270594,
+        "ovtr:id":"bf1acc7d-c1b3-4bcc-b963-af5b26df2735"
     },
     "wof:country":"LB",
     "wof:geomhash":"faf2832b2c75604578ade007abfd6a59",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242670051,
-    "wof:lastmodified":1566594018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazraat Khallet Khazene",
     "wof:parent_id":1108691435,
     "wof:placetype":"locality",

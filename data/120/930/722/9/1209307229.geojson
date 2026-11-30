@@ -26,6 +26,12 @@
     "lbl:bbox":"35.52694,33.355,35.56694,33.395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606692131780: \"9f154356-b520-433b-9f67-0fc1d7f71623\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":280737
+        "gn:id":280737,
+        "ovtr:id":"9f154356-b520-433b-9f67-0fc1d7f71623"
     },
     "wof:country":"LB",
     "wof:geomhash":"23022ca1f1de80678a2bd09ceba4c86a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209307229,
-    "wof:lastmodified":1566593894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ed Demachqiye",
     "wof:parent_id":85632533,
     "wof:placetype":"locality",

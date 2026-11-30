@@ -26,6 +26,12 @@
     "lbl:bbox":"35.68796,33.37663,35.72796,33.41663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230995149806: \"4be94481-133f-4700-9f66-8a31dcf2dab2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":277426
+        "gn:id":277426,
+        "ovtr:id":"4be94481-133f-4700-9f66-8a31dcf2dab2"
     },
     "wof:country":"LB",
     "wof:geomhash":"e5add8cfb0a473796c23ff2123eee2fc",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1226333931,
-    "wof:lastmodified":1566594063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Qenia",
     "wof:parent_id":1108691431,
     "wof:placetype":"locality",

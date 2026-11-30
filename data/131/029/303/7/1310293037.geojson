@@ -26,6 +26,12 @@
     "lbl:bbox":"35.99611,34.02,36.03611,34.06",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471784324119: \"aa3908df-819b-4d10-9539-0c0677258717\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265945
+        "gn:id":265945,
+        "ovtr:id":"aa3908df-819b-4d10-9539-0c0677258717"
     },
     "wof:country":"LB",
     "wof:geomhash":"5c0ed50d11709e148c71bf6370a659f1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310293037,
-    "wof:lastmodified":1566593962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeribet es Sabha",
     "wof:parent_id":421171405,
     "wof:placetype":"locality",

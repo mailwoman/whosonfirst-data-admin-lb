@@ -26,6 +26,12 @@
     "lbl:bbox":"36.03083,34.07472,36.07083,34.11472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757960526420: \"15b16ae1-5c59-44ad-877e-2a933d686167\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":271689
+        "gn:id":271689,
+        "ovtr:id":"15b16ae1-5c59-44ad-877e-2a933d686167"
     },
     "wof:country":"LB",
     "wof:geomhash":"e48c8190d66aeb52d993f50cf1252eba",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209796671,
-    "wof:lastmodified":1566593898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maql el Bouadte",
     "wof:parent_id":421171405,
     "wof:placetype":"locality",

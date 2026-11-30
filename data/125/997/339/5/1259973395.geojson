@@ -26,6 +26,12 @@
     "lbl:bbox":"35.99694,34.48111,36.03694,34.52111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596943017001: \"6b03ddaa-3401-418d-a3db-f3debc43eb5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":266359
+        "gn:id":266359,
+        "ovtr:id":"6b03ddaa-3401-418d-a3db-f3debc43eb5e"
     },
     "wof:country":"LB",
     "wof:geomhash":"1cfc08329aec6e0fcce7225cd354e84d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259973395,
-    "wof:lastmodified":1566594039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ouadi ej Jamous",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

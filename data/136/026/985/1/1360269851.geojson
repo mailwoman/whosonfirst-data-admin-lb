@@ -26,6 +26,12 @@
     "lbl:bbox":"35.96848,34.32413,36.00848,34.36413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755439492143: \"2bd2f21d-8d42-4eb3-9f55-53f96c9fb9f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":276349
+        "gn:id":276349,
+        "ovtr:id":"2bd2f21d-8d42-4eb3-9f55-53f96c9fb9f9"
     },
     "wof:country":"LB",
     "wof:geomhash":"91c445f6d493de3a5937d256f552c4cc",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360269851,
-    "wof:lastmodified":1566593982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bchennata",
     "wof:parent_id":1108691427,
     "wof:placetype":"locality",

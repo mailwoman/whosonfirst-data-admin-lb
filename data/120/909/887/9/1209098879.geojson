@@ -26,6 +26,12 @@
     "lbl:bbox":"35.41167,33.51694,35.45167,33.55694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953338213277: \"ee5d8ceb-c6ce-4e44-b5be-c0c4984cbf37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":273327
+        "gn:id":273327,
+        "ovtr:id":"ee5d8ceb-c6ce-4e44-b5be-c0c4984cbf37"
     },
     "wof:country":"LB",
     "wof:geomhash":"a403c2c1899dd97b2aa1a6fc5c2e0a39",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209098879,
-    "wof:lastmodified":1566593890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jinsnaya",
     "wof:parent_id":85632533,
     "wof:placetype":"locality",

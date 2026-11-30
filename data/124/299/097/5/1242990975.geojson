@@ -26,6 +26,12 @@
     "lbl:bbox":"36.00139,34.45278,36.04139,34.49278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438552570962: \"027e1b9b-0544-49e5-993f-dd137436f9dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":266405
+        "gn:id":266405,
+        "ovtr:id":"027e1b9b-0544-49e5-993f-dd137436f9dd"
     },
     "wof:country":"LB",
     "wof:geomhash":"b564fe0d72cd0e8163350d26d9e01fd5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242990975,
-    "wof:lastmodified":1566594031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aayoun el Ghezlane",
     "wof:parent_id":1108691407,
     "wof:placetype":"locality",

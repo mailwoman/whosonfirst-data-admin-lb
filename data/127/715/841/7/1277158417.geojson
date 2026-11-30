@@ -26,6 +26,12 @@
     "lbl:bbox":"36.18139,33.97083,36.22139,34.01083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060171094579: \"0ad62f2e-09b0-4dc4-b7a5-e9ea6b997c4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":277481
+        "gn:id":277481,
+        "ovtr:id":"0ad62f2e-09b0-4dc4-b7a5-e9ea6b997c4d"
     },
     "wof:country":"LB",
     "wof:geomhash":"61026ac9f1d076f7a9c042e67043e6ca",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277158417,
-    "wof:lastmodified":1566593875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Bourdai",
     "wof:parent_id":421171405,
     "wof:placetype":"locality",
